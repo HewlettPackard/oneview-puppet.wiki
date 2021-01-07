@@ -1,18 +1,16 @@
-Welcome to the oneview-puppet wiki!
+## Welcome to the HPE OneView Puppet SDK (oneview-puppet) wiki!
 
-## Overview
+## Introduction
 
-The Puppet Module for HPE OneView provides resource style declaration capabilities to Puppet manifests for managing HPE OneView Appliances.
-
-## Module description
-
-The Puppet Module for HPE OneView allows for management of HPE OneView Appliances through the use of puppet manifests and resource style declarations, which makes internal use of the HPE OneView Ruby SDK and HPE OneView API.
+The HPE OneView Puppet SDK Module allows for management of HPE OneView Appliances through the use of puppet manifests and resource style declarations, which makes internal use of the HPE OneView Ruby SDK and HPE OneView API.
 
 It adds several resource types to puppet, and uses ensurable methods such as `present`, `absent` and other custom ensurable methods to manage the appliance to allow users to easily create, update, query and delete resources.
 
 For more information on the Puppet Module for HPE OneView resource types and their specifications, see the [Usage](#usage) and [examples](examples).
 
-## Setup
+You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest)
+
+## Setup & Installation
 
 ### Requirements
 
