@@ -1,6 +1,6 @@
 ## Welcome to the HPE OneView Puppet SDK (oneview-puppet) wiki!
 
-## Introduction
+# Introduction
 
 The HPE OneView Puppet SDK Module allows for management of HPE OneView Appliances through the use of puppet manifests and resource style declarations, which makes internal use of the HPE OneView Ruby SDK and HPE OneView API.
 
@@ -10,7 +10,7 @@ For more information on the Puppet Module for HPE OneView resource types and the
 
 You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest)
 
-## Setup & Installation
+# Setup & Installation
 
 ### Requirements
 
@@ -236,7 +236,7 @@ General examples of the usage for each resource and ensurable can be found in th
 
 For more details for each resource type that the Puppet module for HPE OneView adds and their unique ensurable methods, refer to [Resources](RESOURCES.md).
 
-## Reference
+# Reference
 
 The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API calls and the HPE OneView API to execute all actions.
 
@@ -246,7 +246,7 @@ https://github.com/HewlettPackard/oneview-sdk-ruby
 For additional information about the HPE OneView API and about the attributes and options it manages, go to:
 http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-docs/current/index.html
 
-## Contributing and feature requests
+# Contributing and feature requests
 
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it. We are passionate about improving this project, and glad to accept help to make it better.
 
@@ -254,7 +254,7 @@ http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-doc
 
 **Feature Requests:** If you have needs not being met by the current implementation, please let us know (via a new issue). This feedback is crucial for us to deliver a useful product. Do not assume we have already thought of everything, because we assure you that is not the case.
 
-## Testing
+# Testing
  - Style:
    - Rubocop: `$ rake rubocop`
    - Puppet Lint: `$ rake lint`
@@ -264,10 +264,10 @@ http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-doc
 
  For more information please refer to the [Testing guidelines](TESTING.md).
 
-## License
+# License
 
 This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more information.
 
-## Version and changes
+# Version and changes
 
 To view history and notes for this version, view the [Changelog](CHANGELOG.md).
