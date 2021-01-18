@@ -312,9 +312,11 @@ When creating an issue, recommend providing the following and any additional inf
 * [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
 * [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
 * [HPE OneView Ansible Library](https://github.com/HewlettPackard/oneview-ansible)
+* [HPE OneView Ansible Collection](https://github.com/HewlettPackard/oneview-ansible-collection)
 * [HPE OneView Python Library](https://github.com/HewlettPackard/oneview-python)
 * [HPE OneView Go Language Library](https://github.com/HewlettPackard/oneview-golang)
 * [HPE OneView Terraform Library](https://github.com/HewlettPackard/terraform-provider-oneview)
+* [HPE OneView Ruby Library](https://github.com/HewlettPackard/oneview-sdk-ruby)
 
 ### HPE OneView Documentation on the HPE Enterprise Information Library
 
