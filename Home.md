@@ -24,17 +24,22 @@ The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API 
 
 ### Beginning with the Puppet Module for HPE OneView
 
-To install this module from the Puppet Forge, with enough permissions to install puppet modules, use the command:
+Install Option-1: To install this module from the Puppet Forge, with enough permissions to install puppet modules, use the command:
 ```
 puppet module install hewlettpackard-oneview
 ```
 
-Alternatively, you can clone the source code from [Puppet SDK](https://github.com/HewlettPackard/oneview-puppet) into your Puppet module path using the following command:
+Install Option-2: You can clone the source code from [Puppet SDK](https://github.com/HewlettPackard/oneview-puppet) into your Puppet module path using the following command:
 ```bash
 git clone https://github.com/HewlettPackard/oneview-puppet <your_module_path>/oneview
 ```
 
 :exclamation: **NOTE:** HPE recommends that the cloned directory be named `oneview`. It should also be noted that if the directory name contains any dashes it will not be found by puppet.
+
+Install Option-3: Using Docker Hub Image
+   * Pull docker image from Docker Hub:
+   
+The `hewlettpackardenterprise/hpe-oneview-sdk-for-puppet:<tag>` docker image contains an installation of oneview-puppet. The Docker Store image tag consist of two sections: <sdk_version-OV_version>
 
 ***
 
