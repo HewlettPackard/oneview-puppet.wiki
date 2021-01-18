@@ -281,3 +281,30 @@ This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICE
 # Version and changes
 
 To view history and notes for this version, view the [Changelog](CHANGELOG.md).
+
+***
+# Additional Resources 
+
+### HPE OneView Documentation
+
+[HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+
+[HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+
+[HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
+
+[HPE OneView User Guide](http://hpe.com/info/OneView/docs)
+
+[HPE OneView Online Help](http://hpe.com/info/OneView/docs)
+
+[HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
+
+[HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
+
+[HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
+
+### HPE OneView Community
+
+[HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
+
+Learn more about HPE OneView at [hpe.com/info/oneview](https://hpe.com/info/oneview)
