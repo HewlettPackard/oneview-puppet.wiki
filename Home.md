@@ -14,7 +14,7 @@ The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API 
 
 ***
 
-# Setup & Installation
+# Installation
 
 ### Requirements
 
