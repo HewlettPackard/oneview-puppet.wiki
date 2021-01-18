@@ -10,6 +10,8 @@ For more information on the Puppet Module for HPE OneView resource types and the
 
 You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest).
 
+The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API calls and the HPE OneView API to execute all actions. More information on the OneView-Ruby-SDK can be found [here](https://github.com/HewlettPackard/oneview-sdk-ruby)
+
 ***
 
 # Setup & Installation
@@ -239,18 +241,6 @@ oneview_volume{'volume_1':
 General examples of the usage for each resource and ensurable can be found in the [examples](examples) directory.
 
 For more details for each resource type that the Puppet module for HPE OneView adds and their unique ensurable methods, refer to [Resources](RESOURCES.md).
-
-***
-
-# Reference
-
-The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API calls and the HPE OneView API to execute all actions.
-
-More information on the OneView-Ruby-SDK can be found on the official git repository:
-https://github.com/HewlettPackard/oneview-sdk-ruby
-
-For additional information about the HPE OneView API and about the attributes and options it manages, go to:
-http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-docs/current/index.html
 
 ***
 
