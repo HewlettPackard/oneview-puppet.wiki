@@ -283,28 +283,52 @@ This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICE
 To view history and notes for this version, view the [Changelog](CHANGELOG.md).
 
 ***
+
+# Getting Help - How can I get help & support
+
+Are you running into a road block? Have an issue with unexpected behavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-puppet/issues)
+
+When creating an issue, recommend providing the following and any additional information which would help address quicker.
+
+> ### Scenario/Intent
+> [What you are trying to achieve but can't?]
+> ### Environment Details
+> - **OneView Ruby SDK Version:** [Version of this SDK for which you are encountering the issue]
+> - **OneView Appliance Version:** [Version of the OneView appliance you're interacting with]
+> - **OneView Client API Version:** [API version of your client object]
+> - **Platform:** [OS distribution and release version]
+> ### Steps to Reproduce
+> [What are the complete steps needed to do in order to reproduce your problem?]
+> ### Expected Result
+> [What do you *expect* to happen after taking the steps above?]
+> ### Actual Result
+> [What *actually* happens after the steps above? Include error output or a link to a gist.]
+
+***
 # Additional Resources 
 
-### HPE OneView Documentation
+### SDKs for HPE OneView 
 
-[HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+* [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
+* [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
+* [HPE OneView Ansible Library](https://github.com/HewlettPackard/oneview-ansible)
+* [HPE OneView Python Library](https://github.com/HewlettPackard/oneview-python)
+* [HPE OneView Go Language Library](https://github.com/HewlettPackard/oneview-golang)
+* [HPE OneView Terraform Library](https://github.com/HewlettPackard/terraform-provider-oneview)
 
-[HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+### HPE OneView Documentation on the HPE Enterprise Information Library
 
-[HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
-
-[HPE OneView User Guide](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Online Help](http://hpe.com/info/OneView/docs)
-
-[HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+* [HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+* [HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView User Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView Online Help](http://hpe.com/info/OneView/docs)
+* [HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
+* [HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
 
 ### HPE OneView Community
 
-[HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
+* [HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
 
 Learn more about HPE OneView at [hpe.com/info/oneview](https://hpe.com/info/oneview)
