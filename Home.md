@@ -6,7 +6,7 @@ The HPE OneView Puppet SDK Module allows for management of HPE OneView Appliance
 
 It adds several resource types to puppet, and uses ensurable methods such as `present`, `absent` and other custom ensurable methods to manage the appliance to allow users to easily create, update, query and delete resources.
 
-For more information on the Puppet Module for HPE OneView resource types and their specifications, see the [Usage](#usage) and [examples](https://github.com/HewlettPackard/oneview-puppet/tree/master/examples).
+For more information on the Puppet Module for HPE OneView resource types and their specifications, see the [Usage](#Configuration) and [examples](https://github.com/HewlettPackard/oneview-puppet/tree/master/examples).
 
 You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest).
 
@@ -34,7 +34,9 @@ git clone https://github.com/HewlettPackard/oneview-puppet <your_module_path>/on
 
 :exclamation: **NOTE:** HPE recommends that the cloned directory be named `oneview`. It should also be noted that if the directory name contains any dashes it will not be found by puppet.
 
-## Usage
+***
+
+# Configuration
 
 ### OneView appliance authentication
 
@@ -238,6 +240,8 @@ General examples of the usage for each resource and ensurable can be found in th
 
 For more details for each resource type that the Puppet module for HPE OneView adds and their unique ensurable methods, refer to [Resources](RESOURCES.md).
 
+***
+
 # Reference
 
 The Puppet Module for HPE OneView uses the HPE OneView-Ruby-SDK to make all API calls and the HPE OneView API to execute all actions.
@@ -248,6 +252,8 @@ https://github.com/HewlettPackard/oneview-sdk-ruby
 For additional information about the HPE OneView API and about the attributes and options it manages, go to:
 http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-docs/current/index.html
 
+***
+
 # Contributing and feature requests
 
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it. We are passionate about improving this project, and glad to accept help to make it better.
@@ -255,6 +261,8 @@ http://h17007.www1.hpe.com/docs/enterprise/servers/oneview2.0/cic-api/en/api-doc
 **NOTE:** We reserve the right to reject changes that we feel do not fit the scope of this project. For feature additions, please open an issue to discuss your ideas before doing the work.
 
 **Feature Requests:** If you have needs not being met by the current implementation, please let us know (via a new issue). This feedback is crucial for us to deliver a useful product. Do not assume we have already thought of everything, because we assure you that is not the case.
+
+***
 
 # Testing
  - Style:
