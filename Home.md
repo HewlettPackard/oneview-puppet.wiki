@@ -248,17 +248,6 @@ General examples of the usage for each resource and ensurable can be found in th
 For more details for each resource type that the Puppet module for HPE OneView adds and their unique ensurable methods, refer to [Resources](RESOURCES.md).
 
 ***
-
-# Contributing and feature requests
-
-**Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it. We are passionate about improving this project, and glad to accept help to make it better.
-
-**NOTE:** We reserve the right to reject changes that we feel do not fit the scope of this project. For feature additions, please open an issue to discuss your ideas before doing the work.
-
-**Feature Requests:** If you have needs not being met by the current implementation, please let us know (via a new issue). This feedback is crucial for us to deliver a useful product. Do not assume we have already thought of everything, because we assure you that is not the case.
-
-***
-
 # Testing
  - Style:
    - Rubocop: `$ rake rubocop`
@@ -278,7 +267,15 @@ This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICE
 To view history and notes for this version, view the [Changelog](CHANGELOG.md).
 
 ***
+# Contributing and feature requests
 
+**Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it. We are passionate about improving this project, and glad to accept help to make it better.
+
+**NOTE:** We reserve the right to reject changes that we feel do not fit the scope of this project. For feature additions, please open an issue to discuss your ideas before doing the work.
+
+**Feature Requests:** If you have needs not being met by the current implementation, please let us know (via a new issue). This feedback is crucial for us to deliver a useful product. Do not assume we have already thought of everything, because we assure you that is not the case.
+
+***
 # Getting Help - How can I get help & support
 
 Are you running into a road block? Have an issue with unexpected behavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-puppet/issues)
