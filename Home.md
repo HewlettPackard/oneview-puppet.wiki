@@ -6,9 +6,11 @@ The HPE OneView Puppet SDK Module allows for management of HPE OneView Appliance
 
 It adds several resource types to puppet, and uses ensurable methods such as `present`, `absent` and other custom ensurable methods to manage the appliance to allow users to easily create, update, query and delete resources.
 
-For more information on the Puppet Module for HPE OneView resource types and their specifications, see the [Usage](#usage) and [examples](examples).
+For more information on the Puppet Module for HPE OneView resource types and their specifications, see the [Usage](#usage) and [examples](https://github.com/HewlettPackard/oneview-puppet/tree/master/examples).
 
-You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest)
+You can find the latest supported HPE OneView Puppet SDK [here](https://github.com/HewlettPackard/oneview-puppet/releases/latest).
+
+***
 
 # Setup & Installation
 
@@ -25,7 +27,7 @@ To install this module from the Puppet Forge, with enough permissions to install
 puppet module install hewlettpackard-oneview
 ```
 
-Alternatively, you can clone the source code from https://github.com/HewlettPackard/oneview-puppet into your Puppet module path using the following command:
+Alternatively, you can clone the source code from [Puppet SDK](https://github.com/HewlettPackard/oneview-puppet) into your Puppet module path using the following command:
 ```bash
 git clone https://github.com/HewlettPackard/oneview-puppet <your_module_path>/oneview
 ```
